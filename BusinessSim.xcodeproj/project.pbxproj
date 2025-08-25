@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B05E47552D3EE20700391B1D /* Neumorphic in Frameworks */ = {isa = PBXBuildFile; productRef = B05E47542D3EE20700391B1D /* Neumorphic */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B05E47102D3EBDDE00391B1D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -35,16 +39,6 @@
 			path = BusinessSim;
 			sourceTree = "<group>";
 		};
-		B05E47122D3EBDDE00391B1D /* BusinessSimTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BusinessSimTests;
-			sourceTree = "<group>";
-		};
-		B05E471C2D3EBDDE00391B1D /* BusinessSimUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BusinessSimUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,6 +46,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B05E47552D3EE20700391B1D /* Neumorphic in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +71,6 @@
 			isa = PBXGroup;
 			children = (
 				B05E47012D3EBDDB00391B1D /* BusinessSim */,
-				B05E47122D3EBDDE00391B1D /* BusinessSimTests */,
-				B05E471C2D3EBDDE00391B1D /* BusinessSimUITests */,
 				B05E47002D3EBDDB00391B1D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +105,7 @@
 			);
 			name = BusinessSim;
 			packageProductDependencies = (
+				B05E47542D3EE20700391B1D /* Neumorphic */,
 			);
 			productName = BusinessSim;
 			productReference = B05E46FF2D3EBDDB00391B1D /* BusinessSim.app */;
@@ -129,9 +123,6 @@
 			);
 			dependencies = (
 				B05E47112D3EBDDE00391B1D /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				B05E47122D3EBDDE00391B1D /* BusinessSimTests */,
 			);
 			name = BusinessSimTests;
 			packageProductDependencies = (
@@ -152,9 +143,6 @@
 			);
 			dependencies = (
 				B05E471B2D3EBDDE00391B1D /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				B05E471C2D3EBDDE00391B1D /* BusinessSimUITests */,
 			);
 			name = BusinessSimUITests;
 			packageProductDependencies = (
@@ -195,6 +183,9 @@
 			);
 			mainGroup = B05E46F62D3EBDDB00391B1D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B05E47432D3EE0BF00391B1D /* XCRemoteSwiftPackageReference "neumorphic" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B05E47002D3EBDDB00391B1D /* Products */;
 			projectDirPath = "";
@@ -552,6 +543,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B05E47432D3EE0BF00391B1D /* XCRemoteSwiftPackageReference "neumorphic" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/costachung/neumorphic/";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B05E47542D3EE20700391B1D /* Neumorphic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B05E47432D3EE0BF00391B1D /* XCRemoteSwiftPackageReference "neumorphic" */;
+			productName = Neumorphic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B05E46F72D3EBDDB00391B1D /* Project object */;
 }
